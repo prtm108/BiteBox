@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BiteBox</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family
+    =Montserrat:wght@400;600;700;800&family=Pacifico&family=Poppins:wght@300;
+    400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <!-- Restaurant Logo -->
+        <img src="assets/images/Designer.png" alt="Bitebox Logo" width="150">
+        <!-- Navbar -->
+        <nav>
+            <a href="index.html" class="active">Home</a>
+            
+            <a href="menu.html">Menu</a>
+            
+            <a href="about.html" >About</a>
+            
+            <a href="contact.html">Contact</a>
+            
+            <a href="cart.html" class="cart-icon">
+                <span class="cart-wrapper">
+                <img src="assets/icons/cart.png" alt="Cart Icon" width="22" height="22">
+                 <span id="cart-count">0</span>
+            </span>
+            </a>
+
+             <button type="button" id="theme-toggle" class="theme-toggle">
+                <span class="theme-icon">☀</span>
+                <span class="theme-text">
+                    DAY MODE
+                </span>
+            </button>
+
+        </nav>
+    </header>
+    <main>
+        <section>
+            <div id="home-hero">
+                <!-- Welcome Section -->
+                <h1>Delicious Food Delivered to Your <span>Doorstep</span></h1>
+                <p>
+                    Fresh ingredients , Delicious recipies, and fast delivery - all in one place.
+                </p>
+                <div class="hero-buttons">
+                    <a class="order-btn" href="menu.html">Order Now</a>
+                    <a class="menu-btn" href="menu.html">Explore Menu</a>
+                </div>
+            </div>
+        </section>
+        <hr>
+        <section id="features">
+            <h2>Why Choose BiteBox?</h2>
+
+            <article>
+                <img src="assets/images/fresh.png" alt="Fresh Ingredients" width=80>
+                <h3>Fresh Ingredients</h3>
+                <p>Every meal is prepared using fresh vegetables and premium quality ingredients.</p>
+            </article>
+
+            <article>
+                <img src="assets/images/fast.png" alt="Fast DElivery" width=80>
+                <h3>Fast Delivery</h3>
+                <p>
+                    Get your favourite meals delivered quickly to your doorstep.
+                </p>
+            </article>
+            <article>
+                <img src="assets/images/hygenic.png" alt="Hygenic KItchen" width=80>
+                <h3>Hygenic Kitchen</h3>
+                <p>
+                    Our meals are prepared under strict hygine standards by experienced chefs.
+                </p>
+            </article>
+
+            <article>
+                <img src="assets/images/fastdelivery.png" alt="Easy Online Ordering" width=80>
+                <h3>Easy Online Ordering</h3>
+                <p>
+                    Browse the menu, place your order, and enjoy your meal with just few clicks.
+                </p>
+            </article>
+
+        </section>
+        <section>
+
+            <!-- About Section -->
+            <!--
+            <h2> About Bitebox</h2>
+            <p>Bitebox is your one-stop destination
+                for delicious meals prepared using fresh
+                ingredients and delivered right to your doorstep.
+            </p>
+        </section>
+        <section>
+            <hr>
+            <h2>Our Story</h2>
+            <p>
+                Bitebox started with a simple mission-to serve fresh,deicious meals prepared with quality ingredients
+                and deliver with exeptional service. Every meal is crafted with care to bring happiness to our
+                customers.
+            </p>
+        </section>
+        
+        <section>
+            <hr>
+            <h2>Chef's Message</h2>
+            <p>
+                <em>
+                    Every dish at Bitebox is prepared with passion, fresh ingredients, and attention to detail. We
+                    strive to create memorable flavors that bring people together and make every meal special.
+                </em>
+            </p>
+        </section>
+        -->
+            <section id="popular-dishes">
+                <h2>Popular Dishes</h2>
+                <article>
+                    <img src="assets/images/pizza.png" alt="cheese pizza" width=220>
+                    <h3>cheese pizza</h3>
+                    <p class="details">
+                        Loaded with fresh vegitables and mozzarella cheese
+                    </p>
+                    <div class="info">
+                        <p class="ratings"><span>⭐⭐⭐⭐⭐</span><small>(126)</small></p>
+                        <p class="price"><strong>₹249</strong></p>
+                    </div>
+                </article>
+                <article>
+                    <img src="assets/images/burger.png" alt="Chicken Burger" width="220">
+                    <h3>Chicken Burger</h3>
+                    <p class="details">
+                        Crispy chicken patty with fresh lettuce and cheese.
+                    </p>
+
+                    <div class="info">
+                        <p class="ratings"><span>⭐⭐⭐⭐⭐</span><small>(99)</small></p>
+                        <p class="price"><strong>₹199</strong></p>
+                    </div>
+                </article>
+
+                <article>
+                    <img src="assets/images/pasta.png" alt="White Sauce Pasta" width="220">
+                    <h3>White Sauce Pasta</h3>
+                    <p class="details">
+                        Creamy white sauce pasta toasted with herbs and fresh vegitables.
+
+                    </p>
+                    <div class="info">
+                        <p class="ratings"><span>⭐⭐⭐⭐⭐</span><small>(76)</small></p>
+                        <p class="price"><strong>₹299</strong></p>
+                    </div>
+                </article>
+                <article>
+                    <img src="assets/images/cbiryani.png" alt="Chicken Biryani" width="220">
+                    <h3>Chicken Biryani</h3>
+                    <p class="details">
+                        Aromatic basmati rice layered with tender chiucken and authentic spces.
+                    </p>
+                    <div class="info">
+                        <p class="ratings"><span>⭐⭐⭐⭐⭐</span><small>(122)</small></p>
+                        <p class="price"><strong>₹249</strong></p>
+                    </div>
+                </article>
+                <article>
+                    <img src="assets/images/cake.png" alt="Chocolate Cake" width=220>
+                    <h3>Chocolate Cake</h3>
+                    <p class="details">
+                        Rich chocolate sponge layered with creamy chocolate frosting.
+                    </p>
+                    <div class="info">
+                        <p class="ratings"><span>⭐⭐⭐⭐⭐</span><small>(58)</small></p>
+                        <p class="price"><strong>₹149</strong></p>
+                    </div>
+                </article>
+
+            </section>
+            <section id="offer">
+                <hr>
+                <div class="offer-content">
+                    <h2>Today's Speacial Offer</h2>
+                    <p>
+                        Get <b>20% OFF</b>on all orders above <strong>₹499</strong>
+                    </p>
+                    <p>Use Codde: <strong>BITE20</strong></p>
+                    <a href="menu.html">Order Now</a>
+                </div>
+                <!-- <div class="offer-image">
+                <img src="assets/images/offer.png" alt="special offer" width="120" height="120">
+                <img src="assets/images/20-off.png" alt="120 %OFF" width="100" height="100">
+            </div> -->
+            </section>
+            <section id="reviews">
+                <h2>What our Customers Say</h2>
+                <article>
+
+
+                    <p>Amazing food and super fast delivery.
+                        Bitebox is my go-to place every time!
+                    </p>
+                    <div class="customer">
+                        <img src="assets/images/Designer (3).png" alt="Priya Sharma" height="40" width="80">
+                        <div>
+                            <h3>Priya Sharma</h3>
+                            <p><span>⭐⭐⭐⭐⭐</span></p>
+                        </div>
+                    </div>
+                </article>
+                <article>
+                    <p>
+                        The food quality is excellent and
+                        always fresh. Highly recommended!
+                    </p>
+                    <div class="customer">
+                        <img src="assets/images/Designer (4).png" alt="Rahul Verma" height="40" width="80">
+                        <div>
+                            <h3>Rahul Verma</h3>
+
+                            <p><span>⭐⭐⭐⭐⭐</span></p>
+                        </div>
+                    </div>
+                </article>
+                <article>
+                    <p>
+                        Great taste, great service and
+                        very easy to order. Love it!
+                    </p>
+                    <div class="customer">
+                        <img src="assets/images/Designer (5).png" alt="Rahul Verma" height="40" width="80">
+                        <div>
+                            <h3>Anjali Mehta</h3>
+
+                            <p><span>⭐⭐⭐⭐⭐</span></p>
+                        </div>
+                    </div>
+
+                </article>
+            </section>
+            <section id="newsletter">
+                <div class="newsletter-content" -content>
+                    <img src="assets/images/newsletter2.png" alt="Newsletter icon" height="80" width="80">
+                    <div>
+                        <h2>Stay Updated!</h2>
+                        <p>Subscribe to our newsletter and get the latest offers and updates.</p>
+                    </div>
+                </div>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Enter Your email">
+                    <button>Subscribe</button>
+                </div>
+                <div class="newsletter-image">
+                    <img src="assets/images/newsletter1.png" alt="newsletter-food" height="20" width="20">
+                </div>
+            </section>
+            <!-- <aside>
+                <hr>
+                <h2>Customer Notice</h2>
+                <p>
+                    <mark>Free home delivery is available on orders above ₹499.</mark>
+                </p>
+                <p>Delivery services are available from 10:00 AM to 11:00 PM</p>
+            </aside> -->
+
+
+            <!-- <hr>
+
+
+            <Section>
+                <h2>Opening Hours</h2>
+                <p>Monday - Sunday
+                    <br>
+                    10:00 AM - 10:00 PM
+                </p>
+            </Section> -->
+
+
+           <footer>
+      <div class="footer-container">
+        <!-- logo -->
+        <section>
+          <img src="assets/images/Designer.png" alt="BiteBox Logo" width="180" />
+          <p>
+            Delicious food delivered to your doorstep. Fresh, fast and tasty!
+          </p>
+          <div class="footer-socials">
+
+            <a href="#">
+              <img
+              src="assets/images/facebbok.png"
+              alt="facebook"
+              width="35"
+              height="35"
+              />
+            </a>
+            <a href="#">
+            <img
+            src="assets/images/instagram.png"
+              alt="instagram"
+              width="35"
+              height="35"
+            />
+          </a>
+          <a href="#">
+            <img
+              src="assets/images/youtube.png"
+              alt="youtube"
+              width="35"
+              height="35"
+            />
+          </a>
+          <a href="#">
+            <img
+            src="assets/images/twitter.png"
+            alt="twitter"
+            width="35"
+            height="35"
+            />
+          </a>
+        </div>
+        </section>
+        
+        <!-- quick links -->
+        <section>
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="cart.html">Cart</a></li>
+          </ul>
+        </section>
+
+        <!-- customer sevrice -->
+        <section>
+          <h3>Customer Service</h3>
+          <ul>
+            <li>Track Order</li>
+            <li>FAQs</li>
+            <li>Shipping Policy</li>
+            <li>Return Policy</li>
+            <li>Terms & Conditions</li>
+          </ul>
+        </section>
+
+        <!-- contact information -->
+        <section>
+          <h2>Contact Information</h2>
+          <p>
+            Phone : +91 XXXXX XXXXX
+            <br />
+            Email : contact@bitebox.con
+            <br />
+            Location: Pune, Maharashtra
+          </p>
+        </section>
+
+        <!-- payment methods -->
+        <section class="payment-icons">
+          <h3>Payment Methods</h3>
+          <div class="payment-icons">
+            
+            <img src="assets/images/visa.png" alt="visa" width="60" />
+            <img src="assets/images/mastercard.png" alt="mastercard" width="60" />
+            <img src="assets/images/upi.png" alt="upi" width="60" />
+          </div>
+        </section>
+      </div>
+      <p>&copy; 2026 BiteBox. All Rights Reserved.</p>
+    </footer>
+    </main>
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
